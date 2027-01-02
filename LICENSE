@@ -1,0 +1,31 @@
+# Licensing for `picoGRU`
+
+Everything in this repository is released under the **Apache License 2.0**, so the runtime, the pre-trained weights and the examples can be audited, modified and shipped in commercial firmware:
+
+| Directory / Component | License | File |
+| :--- | :--- | :--- |
+| **`include/picogru_mcu.h`** (baseline scalar C99 runtime) | **Apache License 2.0** | [LICENSE-APACHE](LICENSE-APACHE) |
+| **`models/*.mgru` & `*.meta.json`** (open-source pre-trained weights) | **Apache License 2.0** | [LICENSE-APACHE](LICENSE-APACHE) |
+| **`examples/`** (TI MSPM0C1104, STM32U585, ESP32-S3, host quickstart) | **Apache License 2.0** | [LICENSE-APACHE](LICENSE-APACHE) |
+| **`docs/` & `tests/`** (`.mgru` format specification, benchmarks, unit tests) | **Apache License 2.0** | [LICENSE-APACHE](LICENSE-APACHE) |
+| **`training/`** (Studio training guides & demo datasets) | **Apache License 2.0** | [LICENSE-APACHE](LICENSE-APACHE) |
+
+## The `na8ve-sdk` and `na8ve-studio` binaries, and what they make
+
+The binaries attached to this repository's Releases, and na8ve Studio at [studio.na8ve.com](https://studio.na8ve.com), are not covered by Apache-2.0. They come under the na8ve SDK licence, [LICENSE-SDK.txt](LICENSE-SDK.txt) (also `LICENSE-COMMERCIAL.txt` in each release archive):
+
+- **Free tier (Evaluation, no licence):** the models it trains and the projects it compiles are for **personal and non-commercial research use only**, not for commercial products. Generated files carry a notice saying so, and a free-tier model carries the `EVAL` watermark in its header.
+- **Pro, Enterprise Team and OEM licences:** what they make may ship in your products.
+- The files in this repository, the runtime header and the zoo models included, stay Apache-2.0 whichever tool you use with them.
+
+## Commercial Pro Toolchain (`na8ve-SDK`)
+
+For production embedded firmware requiring:
+- Silicon-tuned SIMD/DSP/PIE (`__SMLAD`, Helium MVE, ESP32-S3 vector) & Cortex-M0+ Quarter-Square `QS_MAC` kernels (`1.6x–4x` faster)
+- Packed **INT4** & sensitivity-routed **Mixed-Precision INT4/INT8** (`40–50%` smaller Flash BOM)
+- Hardware-Aware QAT calibrated bit-for-bit to target silicon accumulators & LUTs
+- Automated 14-MCU **Silicon BOM Optimizer** & DMA ping-pong code generation
+- Seamless 1-click OEM IDE packages (**STM32CubeIDE**, **TI CCS**, **ESP-IDF**, **Arduino**, **NXP MCUXpresso**, **Renesas e² studio**, **Zephyr**)
+- Offline air-gapped **AES-128-GCM MCU-UID weight locking** and commercial indemnity
+
+contact **na8ve** (`dev@na8ve.com`) for a closed-source **`na8ve-SDK`** Pro / Enterprise / Silicon OEM license.

@@ -1,0 +1,6 @@
+Q:hello>Hello! I am MSPM0C1104.
+Q:ram>I run in 1024 bytes of RAM.
+Q:flash>I have 16 KB of flash.
+Q:clock>My CPU runs at 24 MHz.
+Q:temp>Board temp is 25 C.
+Q:led>The red LED is on.

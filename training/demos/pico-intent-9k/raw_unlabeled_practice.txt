@@ -1,0 +1,14 @@
+# Practice file for na8ve Studio Step 3 Interactive Labeler!
+# Open this file in Train -> Intent -> Step 3 and assign labels (e.g. pump_on, pump_off, read_flow).
+start the water pump
+turn pump on now
+enable irrigation pump
+switch pump on please
+stop the water pump
+turn pump off now
+disable irrigation pump
+shut off the pump
+what is the flow rate?
+check water flow reading
+read flow sensor now
+how many litres per minute?

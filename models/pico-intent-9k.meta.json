@@ -1,0 +1,187 @@
+{
+  "model_id": "pico-intent-9k",
+  "family": "intent_classifier",
+  "license": "Apache-2.0",
+  "format": "MGRU ABI v1",
+  "blob_bytes": 9308,
+  "sha256": "9b5561a97b278dcf2f1d5412d3a08dc8e104fe338fad6fd19cde6d5fead9de30",
+  "architecture": {
+    "vocab_size": 64,
+    "d_in": 16,
+    "d_h": 44,
+    "num_layers": 2,
+    "num_classes": 43,
+    "max_pool": true,
+    "lut_entries": 64
+  },
+  "runtime_sram_bytes": 348,
+  "silicon_verification": {
+    "board": "TI LP-MSPM0C1104 (Arm Cortex-M0+, 24 MHz, 16 KB Flash, 1 KB SRAM)",
+    "live_turns_exact": "391/391 (100.0%)",
+    "seen_accuracy": "137/137 (100.0%)",
+    "held_out_accuracy": "64/125 (51.2%)",
+    "blind_accuracy": "62/129 (48.1%)",
+    "static_sram_bytes": 368,
+    "peak_stack_bytes": 112,
+    "stack_headroom_bytes": 544
+  },
+  "class_replies": [
+    "one 12-bit adc, 1.5 msps, up to 10 channels.",
+    "a beeper output at 1, 2, 4 or 8 khz.",
+    "the user button is pa16; the other one is reset.",
+    "i am a ti mspm0c1104 on an lp-mspm0c1104 launchpad.",
+    "a 24 mhz internal oscillator and a 32 khz one; no crystal needed.",
+    "uart0 on j101: pa27 tx, pa26 rx, 115200 8n1.",
+    "i have an arm cortex-m0+ cpu at up to 24 mhz.",
+    "a crc-16 unit.",
+    "a 1-channel dma, for the adc.",
+    "i have 16 kb of flash.",
+    "up to 18 gpio pins; two are 5 v tolerant.",
+    "one i2c, up to 1 mbps, with smbus and pmbus.",
+    "led1 is on pa22, with jumper j7 on (pa4 on e2 boards).",
+    "20, 16 or 8 pins: tssop, vssop, wqfn, sot, wson, dsbga.",
+    "pin functions are set in iomux; pa0's is at 0x40428004.",
+    "87 ua per mhz running, 5 ua in standby, 200 na shut down.",
+    "flash me over swd with the launchpad's xds110 probe.",
+    "i have 1 kb of sram.",
+    "gpioa is at 0x400a0000 and uart0 at 0x40108000.",
+    "one spi, up to 12 mbps.",
+    "i run from 1.62 v to 3.6 v.",
+    "swd is pa19 swdio and pa20 swclk; keep them free.",
+    "i work from -40 c to 125 c.",
+    "a temperature sensor inside the chip, on the adc.",
+    "three 16-bit timers, up to 14 pwm outputs.",
+    "one uart; it can do lin, irda, dali and manchester.",
+    "the adc reference is vdd, or 1.4 v or 2.5 v inside.",
+    "a windowed watchdog timer.",
+    "the flow is 27 litres.",
+    "the humidity is 39 percent.",
+    "no pressure reading has come in yet.",
+    "the temperature is 24 degrees.",
+    "ok, the beeper is on.",
+    "ok, the beeper is off.",
+    "ok, led1 is on.",
+    "ok, led1 is off.",
+    "ok, led1 is blinking.",
+    "goodbye! i keep running.",
+    "hello! i am this launchpad. ask me about my chip, my readings or my led.",
+    "i can tell you about my chip and pins, read my sensors, and switch my led or beeper.",
+    "i only know this board. ask me about my chip, a reading or my led.",
+    "you are welcome.",
+    "i am this launchpad: a small language model on its own mspm0c1104."
+  ],
+  "golden_turns": [
+    {
+      "you": "what does the iomux look like?",
+      "cid": 14,
+      "score": 17163894,
+      "ck": 2662292764,
+      "want_reply": "pin functions are set in iomux; pa0's is at 0x40428004."
+    },
+    {
+      "you": "crc?",
+      "cid": 7,
+      "score": 21692970,
+      "ck": 2343984189,
+      "want_reply": "a crc-16 unit."
+    },
+    {
+      "you": "what's the temperature now?",
+      "cid": 31,
+      "score": 20603819,
+      "ck": 1517051372,
+      "want_reply": "the temperature is 1 degrees."
+    },
+    {
+      "you": "what's the humidity now?",
+      "cid": 29,
+      "score": 17915602,
+      "ck": 3742195302,
+      "want_reply": "the humidity is 39 percent."
+    },
+    {
+      "you": "pressure please",
+      "cid": 30,
+      "score": 17737394,
+      "ck": 3710475546,
+      "want_reply": "no pressure reading has come in yet."
+    },
+    {
+      "you": "switch the beeper on please",
+      "cid": 32,
+      "score": 17093518,
+      "ck": 1570922686,
+      "want_reply": "ok, the beeper is on."
+    },
+    {
+      "you": "switch the led on please",
+      "cid": 34,
+      "score": 16685683,
+      "ck": 685791865,
+      "want_reply": "ok, led1 is on."
+    },
+    {
+      "you": "what is the capital of spain?",
+      "cid": 40,
+      "score": 14280153,
+      "ck": 3544537916,
+      "want_reply": "i only know this board. ask me about my chip, a reading or my led."
+    },
+    {
+      "you": "any temperature reading?",
+      "cid": 22,
+      "score": 13071821,
+      "ck": 1461347142,
+      "want_reply": "the temperature is 7 degrees."
+    },
+    {
+      "you": "any temperature reading?",
+      "cid": 22,
+      "score": 13071821,
+      "ck": 1461347142,
+      "want_reply": "the temperature is 39 degrees."
+    },
+    {
+      "you": "could you give me the humidity reading",
+      "cid": 29,
+      "score": 10448522,
+      "ck": 3938280479,
+      "want_reply": "no humidity reading has come in yet."
+    },
+    {
+      "you": "info on the pwm outputs please",
+      "cid": 24,
+      "score": 11472215,
+      "ck": 3611976625,
+      "want_reply": "three 16-bit timers, up to 14 pwm outputs."
+    },
+    {
+      "you": "let the led flash on and off",
+      "cid": 35,
+      "score": 15946483,
+      "ck": 1929143693,
+      "want_reply": "ok, led1 is blinking."
+    },
+    {
+      "you": "sing a song",
+      "cid": 37,
+      "score": 18878085,
+      "ck": 4053294356,
+      "want_reply": "i only know this board. ask me about my chip, a reading or my led."
+    },
+    {
+      "you": "mind telling me the adc sample specs?",
+      "cid": 0,
+      "score": 13077107,
+      "ck": 1030052770,
+      "want_reply": "one 12-bit adc, 1.5 msps, up to 10 channels."
+    },
+    {
+      "you": "mind checking the flow rate right now?",
+      "cid": 28,
+      "score": 9880558,
+      "ck": 460086168,
+      "want_reply": "the flow is 225 litres."
+    }
+  ]
+}

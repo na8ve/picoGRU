@@ -1,0 +1,40 @@
+{
+  "model_id": "pico-byte-lm-6k",
+  "family": "byte_lm_autoregressive",
+  "license": "Apache-2.0",
+  "format": "MGRU ABI v1 (FLAG_AUTOREGRESSIVE_TIED)",
+  "blob_bytes": 6464,
+  "sha256": "18f5bbff5310b15574034dde1151928d0cab02c6334a8167304fa9ad6fda9374",
+  "architecture": {
+    "vocab_size": 256,
+    "d_in": 16,
+    "d_h": 16,
+    "num_layers": 2,
+    "tied_embeddings": true,
+    "lut_entries": 256
+  },
+  "runtime_sram_bytes": 168,
+  "training_metrics": {
+    "loss_float": 0.1037,
+    "loss_qat": 0.1038
+  },
+  "target_fit": "TI MSPM0C1104 (16 KB Flash / 1 KB SRAM), WCH CH32V003, RP2040, ESP32-S3",
+  "prompts": [
+    {
+      "prompt": "CMD:TEMP>",
+      "expected_prefix": "OK:"
+    },
+    {
+      "prompt": "CMD:PING>",
+      "expected_prefix": "PONG"
+    },
+    {
+      "prompt": "CMD:LED:ON>",
+      "expected_prefix": "ACK:"
+    },
+    {
+      "prompt": "CMD:HUM>",
+      "expected_prefix": "OK:"
+    }
+  ]
+}

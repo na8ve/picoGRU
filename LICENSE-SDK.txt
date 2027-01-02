@@ -1,0 +1,48 @@
+NA8VE COMMERCIAL SDK LICENSE (na8ve-SDK v1.0)
+Copyright (c) 2026-2027 na8ve <dev@na8ve.com>. All rights reserved.
+
+These terms cover the na8ve-sdk and na8ve-studio binaries, na8ve Studio at studio.na8ve.com, and
+what they produce ("Output"): trained .mgru models, generated source code, project files and
+firmware images.
+
+1. EVALUATION (FREE) TIER: PERSONAL AND NON-COMMERCIAL RESEARCH USE ONLY
+   Without a valid .n8lic certificate (or, on studio.na8ve.com, without an active Pro or
+   Enterprise Team plan), the binaries and Studio run as the free Evaluation tier: INT8 training
+   and the portable scalar C99 compile, for models up to 10 KB, and Silicon BOM exploration.
+   (a) You may use the free tier and its Output for personal projects, education and
+       non-commercial research, including publishing the results of that research.
+   (b) You may not use free-tier Output in, or distribute it with, a commercial product or
+       service. "Commercial" means sold, licensed, rented or otherwise provided for a fee; used to
+       earn revenue; or used in the business operations of a for-profit organisation.
+   (c) A model trained on the free tier carries the Evaluation watermark (0x4556414C, "EVAL") in
+       its header and stays under these terms wherever it is copied or compiled, including by a
+       licensed copy of the SDK. To use such a model commercially, retrain it under a Pro,
+       Enterprise or OEM licence.
+   (d) Generated files carry a notice stating these terms (and LICENSE-GENERATED.txt). Do not
+       remove or alter it.
+   (e) The picoGRU zoo models (section 4) are Apache-2.0 whatever watermark they carry. A
+       project the free tier compiles from an unmodified zoo model is licensed under the Apache
+       License 2.0 like that model, commercial use included, and its generated files say so in
+       place of the notice in (d). A model trained or changed on the free tier is not a zoo
+       model.
+
+2. PRO / ENTERPRISE AIR-GAPPED / SILICON OEM TIERS (.n8lic CERTIFICATE):
+   Valid Ed25519 offline entitlement certificate unlocks silicon-tuned SIMD/DSP/PIE
+   and Cortex-M0+ QS_MAC lowering, packed INT4 & mixed-precision INT4/INT8 quantization,
+   DMA ping-pong scheduling, turnkey OEM IDE project exporters, MCU-UID AES-128-GCM
+   weight locking, unlimited Flash tiers, and commercial firmware deployment rights.
+
+3. GENERATED FIRMWARE AUDITABILITY:
+   C99 source files emitted by na8ve-SDK under a valid Pro, Enterprise or OEM licence, from a
+   model that is not free-tier Output under section 1(c), may be freely audited, certified
+   (MISRA/IEC/ISO), compiled, and shipped in Licensed OEM Firmware. Files emitted on the free tier
+   are covered by section 1.
+
+4. OPEN-SOURCE COMPONENTS:
+   The picoGRU runtime header (picogru_mcu.h) and the picoGRU model zoo, published at
+   github.com/na8ve/picoGRU, are licensed under the Apache License 2.0. Nothing in these terms
+   restricts what that licence allows for those files.
+
+5. REVERSE ENGINEERING RESTRICTION:
+   Decompiling, disassembling, extracting internal silicon cost tables, or bypassing
+   offline license validation in the compiled na8ve-SDK binary is strictly prohibited.

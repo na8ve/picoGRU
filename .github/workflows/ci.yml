@@ -1,0 +1,27 @@
+name: picoGRU CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  c99-and-models:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run C99 runtime unit tests (-Werror)
+        run: |
+          cc -std=c99 -O2 -Wall -Wextra -Werror -Iinclude tests/test_picogru_mcu.c -o test_picogru_mcu
+          ./test_picogru_mcu
+      - name: Verify must-fail zero-state control
+        run: |
+          cc -std=c99 -O2 -DMGRU_CTRL_ZERO_STATE=1 -Iinclude tests/test_picogru_mcu.c -o test_picogru_ctrl
+          ! ./test_picogru_ctrl
+      - name: Build host quickstart example
+        run: |
+          make -C examples/host_quickstart
+      - name: Verify released .mgru models & bit-exact parity
+        run: |
+          python3 tests/test_models.py

@@ -1,0 +1,49 @@
+text,label,reply
+hello,greeting,Hello! I am your picoGRU microcontroller assistant.
+hi there,greeting,Hello! I am your picoGRU microcontroller assistant.
+hey board,greeting,Hello! I am your picoGRU microcontroller assistant.
+good morning,greeting,Hello! I am your picoGRU microcontroller assistant.
+hello launchpad,greeting,Hello! I am your picoGRU microcontroller assistant.
+greetings,greeting,Hello! I am your picoGRU microcontroller assistant.
+who are you?,identity,I am a bare-metal picoGRU model running in pure integer C99.
+what are you?,identity,I am a bare-metal picoGRU model running in pure integer C99.
+introduce yourself,identity,I am a bare-metal picoGRU model running in pure integer C99.
+tell me about yourself,identity,I am a bare-metal picoGRU model running in pure integer C99.
+what board is this?,identity,I am a bare-metal picoGRU model running in pure integer C99.
+which model are you?,identity,I am a bare-metal picoGRU model running in pure integer C99.
+what is the temperature?,read_temp,Board temperature is 24.5 C.
+read temp now,read_temp,Board temperature is 24.5 C.
+check temperature reading,read_temp,Board temperature is 24.5 C.
+how warm is the board?,read_temp,Board temperature is 24.5 C.
+temperature please,read_temp,Board temperature is 24.5 C.
+give me the temp,read_temp,Board temperature is 24.5 C.
+what is the humidity?,read_humidity,Ambient humidity is 48.0 percent.
+read humidity now,read_humidity,Ambient humidity is 48.0 percent.
+check humidity level,read_humidity,Ambient humidity is 48.0 percent.
+how humid is it?,read_humidity,Ambient humidity is 48.0 percent.
+humidity please,read_humidity,Ambient humidity is 48.0 percent.
+give me the humidity reading,read_humidity,Ambient humidity is 48.0 percent.
+turn the led on,led_on,OK — LED1 is now ON.
+switch led on please,led_on,OK — LED1 is now ON.
+enable the light,led_on,OK — LED1 is now ON.
+led on now,led_on,OK — LED1 is now ON.
+light up led1,led_on,OK — LED1 is now ON.
+power on the led,led_on,OK — LED1 is now ON.
+turn the led off,led_off,OK — LED1 is now OFF.
+switch led off please,led_off,OK — LED1 is now OFF.
+disable the light,led_off,OK — LED1 is now OFF.
+led off now,led_off,OK — LED1 is now OFF.
+shut off led1,led_off,OK — LED1 is now OFF.
+power off the led,led_off,OK — LED1 is now OFF.
+how much flash do you have?,memory_specs,16 KB Flash and 1 KB static SRAM (zero malloc).
+how much sram onboard?,memory_specs,16 KB Flash and 1 KB static SRAM (zero malloc).
+memory size specs,memory_specs,16 KB Flash and 1 KB static SRAM (zero malloc).
+flash and ram details,memory_specs,16 KB Flash and 1 KB static SRAM (zero malloc).
+what is your memory budget?,memory_specs,16 KB Flash and 1 KB static SRAM (zero malloc).
+check ram and flash specs,memory_specs,16 KB Flash and 1 KB static SRAM (zero malloc).
+what is the capital of spain?,out_of_scope,I only know this microcontroller — ask about readings, specs, or my LED.
+sing a song,out_of_scope,I only know this microcontroller — ask about readings, specs, or my LED.
+tell me a joke,out_of_scope,I only know this microcontroller — ask about readings, specs, or my LED.
+who won the world cup?,out_of_scope,I only know this microcontroller — ask about readings, specs, or my LED.
+order me a pizza,out_of_scope,I only know this microcontroller — ask about readings, specs, or my LED.
+what is the weather in tokyo?,out_of_scope,I only know this microcontroller — ask about readings, specs, or my LED.

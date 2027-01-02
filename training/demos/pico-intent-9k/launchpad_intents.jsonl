@@ -1,0 +1,32 @@
+{"text": "hello", "label": "greeting", "reply": "Hello! I am your picoGRU microcontroller assistant."}
+{"text": "hi there", "label": "greeting", "reply": "Hello! I am your picoGRU microcontroller assistant."}
+{"text": "hey board", "label": "greeting", "reply": "Hello! I am your picoGRU microcontroller assistant."}
+{"text": "good morning", "label": "greeting", "reply": "Hello! I am your picoGRU microcontroller assistant."}
+{"text": "who are you?", "label": "identity", "reply": "I am a bare-metal picoGRU model running in pure integer C99."}
+{"text": "what are you?", "label": "identity", "reply": "I am a bare-metal picoGRU model running in pure integer C99."}
+{"text": "introduce yourself", "label": "identity", "reply": "I am a bare-metal picoGRU model running in pure integer C99."}
+{"text": "what board is this?", "label": "identity", "reply": "I am a bare-metal picoGRU model running in pure integer C99."}
+{"text": "what is the temperature?", "label": "read_temp", "reply": "Board temperature is 24.5 C."}
+{"text": "read temp now", "label": "read_temp", "reply": "Board temperature is 24.5 C."}
+{"text": "check temperature reading", "label": "read_temp", "reply": "Board temperature is 24.5 C."}
+{"text": "temperature please", "label": "read_temp", "reply": "Board temperature is 24.5 C."}
+{"text": "what is the humidity?", "label": "read_humidity", "reply": "Ambient humidity is 48.0 percent."}
+{"text": "read humidity now", "label": "read_humidity", "reply": "Ambient humidity is 48.0 percent."}
+{"text": "check humidity level", "label": "read_humidity", "reply": "Ambient humidity is 48.0 percent."}
+{"text": "humidity please", "label": "read_humidity", "reply": "Ambient humidity is 48.0 percent."}
+{"text": "turn the led on", "label": "led_on", "reply": "OK — LED1 is now ON."}
+{"text": "switch led on please", "label": "led_on", "reply": "OK — LED1 is now ON."}
+{"text": "enable the light", "label": "led_on", "reply": "OK — LED1 is now ON."}
+{"text": "led on now", "label": "led_on", "reply": "OK — LED1 is now ON."}
+{"text": "turn the led off", "label": "led_off", "reply": "OK — LED1 is now OFF."}
+{"text": "switch led off please", "label": "led_off", "reply": "OK — LED1 is now OFF."}
+{"text": "disable the light", "label": "led_off", "reply": "OK — LED1 is now OFF."}
+{"text": "led off now", "label": "led_off", "reply": "OK — LED1 is now OFF."}
+{"text": "how much flash do you have?", "label": "memory_specs", "reply": "16 KB Flash and 1 KB static SRAM (zero malloc)."}
+{"text": "how much sram onboard?", "label": "memory_specs", "reply": "16 KB Flash and 1 KB static SRAM (zero malloc)."}
+{"text": "memory size specs", "label": "memory_specs", "reply": "16 KB Flash and 1 KB static SRAM (zero malloc)."}
+{"text": "flash and ram details", "label": "memory_specs", "reply": "16 KB Flash and 1 KB static SRAM (zero malloc)."}
+{"text": "what is the capital of spain?", "label": "out_of_scope", "reply": "I only know this microcontroller — ask about readings, specs, or my LED."}
+{"text": "sing a song", "label": "out_of_scope", "reply": "I only know this microcontroller — ask about readings, specs, or my LED."}
+{"text": "tell me a joke", "label": "out_of_scope", "reply": "I only know this microcontroller — ask about readings, specs, or my LED."}
+{"text": "order me a pizza", "label": "out_of_scope", "reply": "I only know this microcontroller — ask about readings, specs, or my LED."}

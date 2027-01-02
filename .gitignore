@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.vscode/
+*.pem
+*.n8lic
+.na8ve-studio-permissions.json

@@ -1,0 +1,76 @@
+{
+  "model_id": "pico-byte-gen-6k",
+  "family": "byte_lm_autoregressive",
+  "license": "Apache-2.0",
+  "format": "MGRU ABI v1 (FLAG_AUTOREGRESSIVE_TIED)",
+  "description": "Autoregressive byte-level English sentence generator (L=2, d=16, V=256, tied embedding/output table, 5,120 matrix weights, 64-byte state, 0 B logit RAM). Composes complete plain-English board replies one byte at a time on a 16 KB Flash / 1 KB SRAM MCU with zero canned reply dictionary.",
+  "blob_bytes": 6464,
+  "sha256": "9e8a098b1d260526df72334b75544a2098ed09e6a5465146f709962c0912de98",
+  "architecture": {
+    "vocab_size": 256,
+    "d_in": 16,
+    "d_h": 16,
+    "num_layers": 2,
+    "matrix_weights": 5120,
+    "total_scalars_with_bias": 5440,
+    "recurrent_state_bytes": 64,
+    "logit_buffer_bytes": 0,
+    "tied_embeddings": true,
+    "lut_entries": 256
+  },
+  "runtime_sram_bytes": 144,
+  "training_metrics": {
+    "loss_float": 0.0621,
+    "loss_qat": 0.0623,
+    "int_accuracy": 1.0,
+    "layer_snr_db": [
+      21.82,
+      21.96
+    ],
+    "corpus": "training/demos/pico-byte-gen-6k/board_sentences_corpus.txt"
+  },
+  "silicon_verified": {
+    "board": "TI LP-MSPM0C1104 (Arm Cortex-M0+ @ 24 MHz, 16 KB Flash, 1 KB SRAM)",
+    "elf_flash_bytes": 10200,
+    "elf_sram_bytes": 512,
+    "kernel": "scalar C99 (include/picogru_mcu.h, zero-logit-RAM streaming argmax)",
+    "host_vs_silicon_exact": "6/6 (100%)",
+    "prefill_cyc_per_byte": 55424,
+    "prefill_tok_per_sec": 433.0,
+    "gen_cyc_per_byte": 239019,
+    "gen_ms_per_byte": 9.96,
+    "gen_tok_per_sec": 100.4,
+    "turn_tok_per_sec_range": [
+      116.0,
+      125.6
+    ],
+    "notes": "Measured live via TIMG8 hardware counter on COM15. Baseline scalar C99 achieves 100.4 tok/s pure generation (124.3 tok/s turn); Pro QS_MAC kernel targets ~160 tok/s."
+  },
+  "target_fit": "TI LP-MSPM0C1104 (silicon verified 6/6 exact), WCH CH32V003, RP2040, STM32U585, ESP32-S3",
+  "prompts": [
+    {
+      "prompt": "Q:hello>",
+      "expected_prefix": "Hello! I am MSPM0C1104."
+    },
+    {
+      "prompt": "Q:ram>",
+      "expected_prefix": "I run in 1024 bytes of RAM."
+    },
+    {
+      "prompt": "Q:flash>",
+      "expected_prefix": "I have 16 KB of flash."
+    },
+    {
+      "prompt": "Q:clock>",
+      "expected_prefix": "My CPU runs at 24 MHz."
+    },
+    {
+      "prompt": "Q:temp>",
+      "expected_prefix": "Board temp is 25 C."
+    },
+    {
+      "prompt": "Q:led>",
+      "expected_prefix": "The red LED is on."
+    }
+  ]
+}
